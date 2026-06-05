@@ -41,3 +41,4 @@ frontend/config.js
 *.db
 __pycache__/
 frontend/config.js
+frontend/.idea/
