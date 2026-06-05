@@ -6,7 +6,7 @@
     <title>LEXORA — Start Exam</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Fraunces:ital,wght@0,400;1,300&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
 
     <link rel="stylesheet" href="transitions.css" />
     <script defer src="transitions.js"></script>
@@ -24,23 +24,24 @@
         }
 
         :root {
-            --bg:          #fdf7f0;
-            --surface:     #fff9f4;
-            --peach:       #f0a080;
-            --peach-soft:  #fce8dc;
-            --peach-pale:  #fff1ea;
-            --rose-soft:   #fddcdc;
-            --rose:        #f0a0a0;
-            --sage:        #84b8a4;
-            --sage-soft:   #d0ece4;
-            --lav:         #a89cd4;
-            --lav-soft:    #e4e0f4;
-            --amber:       #f0c060;
-            --amber-soft:  #fef3d0;
-            --text:        #2e2218;
-            --text-mid:    #6b4e3c;
-            --text-muted:  #a88878;
-            --border:      #ead8cc;
+            --bg:          #0f1923;
+            --surface:     #162230;
+            --peach:       #00c9a7;
+            --peach-soft:  #0d3d36;
+            --peach-pale:  #0a2e28;
+            --peach-deep:  #00a88a;
+            --rose-soft:   #3d3010;
+            --rose:        #f4c94e;
+            --sage:        #4a9eba;
+            --sage-soft:   #0d2d3d;
+            --lav:         #7b8cde;
+            --lav-soft:    #1a2040;
+            --amber:       #f4c94e;
+            --amber-soft:  #3d3010;
+            --text:        #e8f4f1;
+            --text-mid:    #a0c4bc;
+            --text-muted:  #607d78;
+            --border:      #1e3a44;
             --radius:      22px;
             --radius-sm:   12px;
             --radius-xs:   8px;
@@ -73,7 +74,7 @@
             align-items: center;
             justify-content: space-between;
             padding: 18px 44px;
-            background: rgba(255,249,244,.80);
+            background: var(--surface);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border-bottom: 1px solid rgba(234,216,204,.7);
@@ -81,7 +82,7 @@
         }
 
         .logo {
-            font-family: 'Fraunces', serif;
+            font-family: 'DM Serif Display', serif;
             font-size: 1.5rem;
             letter-spacing: -.4px;
             color: var(--text);
@@ -161,7 +162,7 @@
         .glass-card {
             width: 100%;
             max-width: 740px;
-            background: rgba(255,249,244,.72);
+            background: var(--surface);
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
             border: 1.5px solid rgba(234,216,204,.9);
@@ -207,7 +208,7 @@
         .welcome-block { display: flex; flex-direction: column; gap: 10px; }
         .welcome-icon { font-size: 2rem; margin-bottom: 4px; }
         .welcome-title {
-            font-family: 'Fraunces', serif;
+            font-family: 'DM Serif Display', serif;
             font-size: 1.7rem;
             font-weight: 400;
             color: var(--text);

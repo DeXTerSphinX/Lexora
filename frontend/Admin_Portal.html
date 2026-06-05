@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>LEXORA — Admin Portal</title>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Fraunces:ital,wght@0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
     <link rel="stylesheet" href="transitions.css"/>
     <script defer src="transitions.js"></script>
     <script src="config.js"></script>
@@ -14,48 +14,49 @@
     <style>
         :root {
             /* ── Exact same palette as student screens ── */
-            --bg:           #fdf7f0;
-            --surface:      #fff9f4;
-            --surface-2:    #fef4ec;
+            --bg:           #0f1923;
+            --surface:      #162230;
+            --surface-2:    #0d2d3d;
 
-            --peach:        #f0a080;
-            --peach-soft:   #fce8dc;
-            --peach-pale:   #fff1ea;
-            --rose-soft:    #fddcdc;
-            --rose:         #f0a0a0;
-            --sage:         #84b8a4;
-            --sage-soft:    #d0ece4;
-            --lav:          #a89cd4;
-            --lav-soft:     #e4e0f4;
-            --amber:        #f0c060;
-            --amber-soft:   #fef3d0;
+            --peach:        #00c9a7;
+            --peach-soft:   #0d3d36;
+            --peach-pale:   #0a2e28;
+            --peach-deep:   #00a88a;
+            --rose-soft:    #3d3010;
+            --rose:         #f4c94e;
+            --sage:         #4a9eba;
+            --sage-soft:    #0d2d3d;
+            --lav:          #7b8cde;
+            --lav-soft:     #1a2040;
+            --amber:        #f4c94e;
+            --amber-soft:   #3d3010;
 
             /* Text */
-            --text:         #2e2218;
-            --text-mid:     #6b4e3c;
-            --text-muted:   #a88878;
-            --text-light:   #c4aca0;
+            --text:         #e8f4f1;
+            --text-mid:     #a0c4bc;
+            --text-muted:   #607d78;
+            --text-light:   #607d78;
 
             /* Borders */
-            --border:       #ead8cc;
-            --border-soft:  #f0e4d8;
+            --border:       #1e3a44;
+            --border-soft:  #1e3a44;
 
             /* Sidebar — warm pastel, matches student theme */
-            --sidebar-bg:        #fff4ec;
-            --sidebar-border:    #ead8cc;
-            --sidebar-text:      #6b4e3c;
-            --sidebar-muted:     #b89888;
-            --sidebar-active-bg: #fce8dc;
-            --sidebar-active-tx: #c05c34;
+            --sidebar-bg:        #162230;
+            --sidebar-border:    #1e3a44;
+            --sidebar-text:      #a0c4bc;
+            --sidebar-muted:     #607d78;
+            --sidebar-active-bg: #0d3d36;
+            --sidebar-active-tx: #00c9a7;
 
-            --slate-pale:   #fdf0e8;
-            --blue-soft:    #e4e0f4;
+            --slate-pale:   #0a2e28;
+            --blue-soft:    #1a2040;
 
             --radius:    18px;
             --radius-sm: 10px;
             --radius-xs: 6px;
-            --shadow:    0 2px 20px rgba(180,100,60,.07);
-            --shadow-sm: 0 1px 6px rgba(180,100,60,.04);
+            --shadow:    0 2px 20px rgba(0,0,0,.24);
+            --shadow-sm: 0 1px 6px rgba(0,0,0,.18);
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -90,7 +91,7 @@
             margin-bottom: 8px;
         }
         .logo-text {
-            font-family: 'Fraunces', serif;
+            font-family: 'DM Serif Display', serif;
             font-size: 1.45rem;
             color: var(--text);
             letter-spacing: -.3px;
@@ -214,7 +215,7 @@
         }
 
         .topbar-title {
-            font-family: 'Fraunces', serif;
+            font-family: 'DM Serif Display', serif;
             font-size: 1rem;
             font-weight: 500;
             color: var(--text);
@@ -936,7 +937,7 @@
             margin-bottom: 4px;
         }
         .page-heading h1 {
-            font-family: 'Fraunces', serif;
+            font-family: 'DM Serif Display', serif;
             font-size: 1.3rem; font-weight: 500; color: var(--text);
         }
         .page-heading p { font-size: .78rem; color: var(--text-muted); margin-top: 2px; }
